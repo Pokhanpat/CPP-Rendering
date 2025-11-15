@@ -1,0 +1,3 @@
+C:/Users/smari/Desktop/programing-shit/cpp test prok/build/CMakeFiles/TestProj.dir
+C:/Users/smari/Desktop/programing-shit/cpp test prok/build/CMakeFiles/edit_cache.dir
+C:/Users/smari/Desktop/programing-shit/cpp test prok/build/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,38 @@
+[
+{
+  "directory": "C:/Users/smari/Desktop/programing-shit/cpp test prok/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\c++.exe -g -o CMakeFiles\\TestProj.dir\\Camera.cpp.obj -c \"C:\\Users\\smari\\Desktop\\programing-shit\\cpp test prok\\Camera.cpp\"",
+  "file": "C:/Users/smari/Desktop/programing-shit/cpp test prok/Camera.cpp",
+  "output": "C:/Users/smari/Desktop/programing-shit/cpp test prok/build/CMakeFiles/TestProj.dir/Camera.cpp.obj"
+},
+{
+  "directory": "C:/Users/smari/Desktop/programing-shit/cpp test prok/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\c++.exe -g -o CMakeFiles\\TestProj.dir\\Renderer.cpp.obj -c \"C:\\Users\\smari\\Desktop\\programing-shit\\cpp test prok\\Renderer.cpp\"",
+  "file": "C:/Users/smari/Desktop/programing-shit/cpp test prok/Renderer.cpp",
+  "output": "C:/Users/smari/Desktop/programing-shit/cpp test prok/build/CMakeFiles/TestProj.dir/Renderer.cpp.obj"
+},
+{
+  "directory": "C:/Users/smari/Desktop/programing-shit/cpp test prok/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\c++.exe -g -o CMakeFiles\\TestProj.dir\\Tri.cpp.obj -c \"C:\\Users\\smari\\Desktop\\programing-shit\\cpp test prok\\Tri.cpp\"",
+  "file": "C:/Users/smari/Desktop/programing-shit/cpp test prok/Tri.cpp",
+  "output": "C:/Users/smari/Desktop/programing-shit/cpp test prok/build/CMakeFiles/TestProj.dir/Tri.cpp.obj"
+},
+{
+  "directory": "C:/Users/smari/Desktop/programing-shit/cpp test prok/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\c++.exe -g -o CMakeFiles\\TestProj.dir\\main.cpp.obj -c \"C:\\Users\\smari\\Desktop\\programing-shit\\cpp test prok\\main.cpp\"",
+  "file": "C:/Users/smari/Desktop/programing-shit/cpp test prok/main.cpp",
+  "output": "C:/Users/smari/Desktop/programing-shit/cpp test prok/build/CMakeFiles/TestProj.dir/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/smari/Desktop/programing-shit/cpp test prok/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\c++.exe -g -o CMakeFiles\\TestProj.dir\\v2_d.cpp.obj -c \"C:\\Users\\smari\\Desktop\\programing-shit\\cpp test prok\\v2_d.cpp\"",
+  "file": "C:/Users/smari/Desktop/programing-shit/cpp test prok/v2_d.cpp",
+  "output": "C:/Users/smari/Desktop/programing-shit/cpp test prok/build/CMakeFiles/TestProj.dir/v2_d.cpp.obj"
+},
+{
+  "directory": "C:/Users/smari/Desktop/programing-shit/cpp test prok/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\c++.exe -g -o CMakeFiles\\TestProj.dir\\v3_d.cpp.obj -c \"C:\\Users\\smari\\Desktop\\programing-shit\\cpp test prok\\v3_d.cpp\"",
+  "file": "C:/Users/smari/Desktop/programing-shit/cpp test prok/v3_d.cpp",
+  "output": "C:/Users/smari/Desktop/programing-shit/cpp test prok/build/CMakeFiles/TestProj.dir/v3_d.cpp.obj"
+}
+]
